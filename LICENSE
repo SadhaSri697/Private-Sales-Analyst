@@ -1,0 +1,51 @@
+Copyright (c) 2026 SJ Sadha Sri
+All rights reserved.
+
+PRIVATE SALES ANALYST — LICENSE AND COPYING NOTICE
+
+This software and its associated documentation, source code, designs,
+graphics, icons, sample data, and assets (collectively, the "Software")
+are the exclusive intellectual property of SJ Sadha Sri.
+
+1. Permitted Use
+   You may access, run, and install the official published version of
+   Private Sales Analyst through its authorized web link for personal,
+   educational, or internal business data analysis purposes, using your
+   own CSV files.
+
+2. Restrictions
+   Without prior written permission from the copyright holder (SJ Sadha Sri),
+   you may NOT:
+   - Copy, reproduce, or redistribute the Software or substantial portions
+     of it, whether modified or unmodified;
+   - Sell, sublicense, rent, lease, or commercially exploit the Software;
+   - Republish, mirror, or host the Software as your own website, app,
+     or service;
+   - Remove, obscure, or alter any copyright notice, branding, or
+     attribution contained in the Software.
+
+3. Privacy and Data Ownership
+   All CSV files and data you load into Private Sales Analyst remain
+   exclusively yours. Processing takes place locally inside your web
+   browser, and the author makes no claim over your data.
+
+4. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+   SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+   All observations, summaries, and profit/loss calculations produced by
+   the Software are descriptive insights based solely on the input file
+   and are not financial, investment, or professional advice.
+
+5. Third-Party Components
+   At runtime in the browser, Private Sales Analyst loads Pyodide, NumPy,
+   and pandas from the jsDelivr CDN. Those third-party libraries remain
+   subject to their respective open-source licenses.
+
+For licensing or permission inquiries, please contact the repository
+owner via GitHub: https://github.com/SadhaSri697/Private-Sales-Analyst

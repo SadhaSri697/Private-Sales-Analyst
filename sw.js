@@ -1,6 +1,6 @@
 // Service worker: lets the app install and keep working offline after the first visit.
 // Change the version numbers below whenever you update the site, so visitors get the new files.
-const APP = "psa-app-v2", ENGINE = "psa-engine-v1";
+const APP = "psa-app-v3", ENGINE = "psa-engine-v1";
 const SHELL = ["./", "index.html", "sample_sales.csv", "manifest.webmanifest", "static/style.css", "static/app.js", "static/worker.js",
   "static/icon.png", "static/icon-192.png", "static/icon-512.png", "static/hero.jpg", "static/background.jpg",
   "static/python/analyzer.py", "static/python/insights.py", "static/python/api.py"];
