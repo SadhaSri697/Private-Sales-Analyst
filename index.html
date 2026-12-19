@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Sales Analyst</title>
+  <link rel="icon" type="image/png" href="static/icon.png">
+  <link rel="apple-touch-icon" href="static/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#14102b">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="static/icon.png" alt="" width="38" height="38">
+    <h1>Private Sales Analyst</h1>
+  </div>
+  <div class="actions"><button id="install" class="ghost" hidden>Install app</button> <button id="clear" class="danger" hidden>Clear data</button></div>
+</header>
+<main>
+  <ol id="stepper" aria-label="Progress"><li class="on">1. Upload</li><li>2. Choose files</li><li>3. Results</li></ol>
+  
+  <section id="welcome" class="step">
+    <div class="hero">
+      <div>
+        <h2>See what is in your data without sending it anywhere</h2>
+        <p class="lead">Drop in any CSV file, several files, a whole folder or a ZIP. Get a data check, charts, a written summary and observations to investigate, all inside your own browser. Sales and stock files also get profit and loss insights.</p>
+        <div class="cta">
+          <label class="button">Choose CSV files or a ZIP <input type="file" id="file" accept=".csv,.zip" multiple hidden></label>
+          <label class="button alt">Choose a folder <input type="file" id="folder" webkitdirectory multiple hidden></label>
+          <button type="button" id="sample" class="ghost">Try sample data</button>
+        </div>
+        <p id="engine" class="small" role="status">Starting the analysis engine...</p>
+        <ul class="pills" aria-label="Works with"><li>Sales</li><li>Stock</li><li>Surveys</li><li>Student records</li><li>Health data</li><li>Any CSV</li></ul>
+        <p class="small">No file handy? "Try sample data" loads a small fictional sales file.</p>
+      </div>
+      <div class="hero-art">
+        <img src="static/hero.jpg" alt="A glowing blue arrow rising over a city skyline, with chart lines and dollar symbols">
+      </div>
+    </div>
+    <ul class="perks">
+      <li><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#ece8ff"/><rect x="11" y="18" width="18" height="13" rx="3" fill="#5b3fd0"/><path d="M14 18v-3a6 6 0 0 1 12 0v3" fill="none" stroke="#5b3fd0" stroke-width="3"/></svg>
+        <div><strong>Stays in your browser</strong><span>Files are read and analysed inside this tab. They are never uploaded to any server.</span></div></li>
+      <li><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#d9f6fb"/><path d="M12 21l6 6 11-13" fill="none" stroke="#0891b2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div><strong>Checks before it counts</strong><span>Finds missing values, duplicates and odd numbers. Cleans only what you tick.</span></div></li>
+      <li><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#ece8ff"/><rect x="10" y="22" width="5" height="9" rx="1.5" fill="#5b3fd0"/><rect x="17.5" y="16" width="5" height="15" rx="1.5" fill="#5b3fd0"/><rect x="25" y="10" width="5" height="21" rx="1.5" fill="#4326ad"/></svg>
+        <div><strong>Shows its working</strong><span>Figures come with their formulas. Suggestions are observations, not forecasts.</span></div></li>
+    </ul>
+  </section>
+
+  <section id="files" class="step" hidden>
+    <h2>Your files</h2>
+    <button class="ghost back" data-to="welcome">&larr; Upload different files</button>
+    <p id="skipped" class="small"></p>
+    <div id="filelist"></div>
+    <p><label><input type="radio" name="scope" value="separate" checked> Analyse each ticked file separately</label><br>
+       <label><input type="radio" name="scope" value="combine"> Combine the ticked files into one table first (rows are stacked, matched by column name)</label></p>
+    <button id="runreport">Quick report</button>
+    <button id="runsales" class="ghost">Sales and stock analysis (profit, products, regions)</button>
+    <p class="small">Quick report works on any CSV file. Sales and stock analysis needs a column with the sales amount.</p>
+  </section>
+
+  <section id="report" class="step" hidden>
+    <h2>Quick report</h2>
+    <button class="ghost back" data-to="files">&larr; Choose files again</button>
+    <div id="reports"></div>
+  </section>
+
+  <section id="mapping" class="step" hidden>
+    <h2>1. Match your columns</h2>
+    <button class="ghost back" data-to="files">&larr; Back to your files</button>
+    <p id="fileinfo"></p>
+    <div class="scroll"><table id="preview"></table></div>
+    <p>Tell the app which column is which. Only <strong>Sales amount</strong> is required. Leave the others blank if your file doesn't have them.</p>
+    <form id="mapform"></form>
+  </section>
+
+  <section id="quality" class="step" hidden>
+    <h2>2. Data-quality report</h2>
+    <button class="ghost back" data-to="mapping">&larr; Back to column matching</button>
+    <p class="small">Your original data is never changed. Cleaning actions only affect the analysis, and only if you tick them.</p>
+    <div id="issues"></div>
+    <div id="actions"></div>
+    <button id="go">Continue to analysis</button>
+  </section>
+
+  <section id="analysis" class="step" hidden>
+    <h2>3. Sales and stock analysis</h2>
+    <button class="ghost back" data-to="quality">&larr; Back to data quality</button>
+    <p id="rowsinfo" class="small"></p>
+    <div id="metrics" class="cards"></div>
+    <div id="charts" class="charts"></div>
+    <h3>Things worth investigating</h3>
+    <div id="obs"></div>
+    <h2>4. Ask a question</h2>
+    <form id="askform">
+      <input id="q" type="text" maxlength="300" placeholder="e.g. Which product had the highest sales?" aria-label="Your question">
+      <button>Ask</button>
+    </form>
+    <div id="examples"></div>
+    <div id="answer" aria-live="polite"></div>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 SJ Sadha Sri. All rights reserved.</p>
+</footer>
+<div id="banner" role="alert" hidden><span id="bannertext"></span><button id="bannerclose" type="button" aria-label="Dismiss message">&times;</button></div>
+<div id="busy" role="status" aria-live="polite" hidden><div class="spin"></div><div style="flex:1"><strong id="busytext"></strong><div class="meter"><i id="busybar"></i></div></div></div>
+<script src="static/app.js"></script>
+</body>
+</html>

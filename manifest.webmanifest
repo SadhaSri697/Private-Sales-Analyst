@@ -1,0 +1,14 @@
+{
+  "name": "Private Sales Analyst",
+  "short_name": "Sales Analyst",
+  "description": "Analyse any CSV file privately in your browser. Files are never uploaded.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14102b",
+  "theme_color": "#14102b",
+  "icons": [
+    {"src": "static/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "static/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

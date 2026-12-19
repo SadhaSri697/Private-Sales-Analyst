@@ -1,0 +1,77 @@
+Order Date,Product,Region,Units Sold,Revenue,Unit Cost
+2026-01-08,Canvas Tote Bag,West,5,87.83,7
+2026-01-17,Canvas Tote Bag,South,10,179.94,7
+2026-01-17,Notebook Set,South,6,91.73,5
+2026-01-18,Ceramic Mug,South,8,92.26,4.5
+2026-01-22,Canvas Tote Bag,South,7,125.72,7
+2026-01-24,Scented Candle,North,8,168.27,8
+2026-01-26,Notebook Set,North,9,138.51,5
+2026-01-28,Canvas Tote Bag,South,4,70.39,7
+2026-01-31,Canvas Tote Bag,West,6,111.07,7
+2026-02-04,Scented Candle,South,7,154.63,8
+2026-02-06,Canvas Tote Bag,East,6,107.77,7
+2026-02-08,Ceramic Mug,North,4,47.93,4.5
+2026-02-08,Ceramic Mug,West,3,36.43,4.5
+2026-02-09,Scented Candle,East,3,68.53,8
+2026-02-13,Ceramic Mug,South,1,12.11,4.5
+2026-02-15,Notebook Set,North,6,92.71,5
+2026-02-19,Ceramic Mug,East,1,11.66,4.5
+2026-02-20,Scented Candle,West,4,89.09,8
+2026-02-23,Notebook Set,East,3,47.05,5
+2026-02-24,Canvas Tote Bag,West,2,35.71,7
+2026-02-28,Ceramic Mug,West,9,106.44,4.5
+2026-03-03,Canvas Tote Bag,West,9,154.86,7
+2026-03-08,Ceramic Mug,South,8,95.2,4.5
+2026-03-13,Ceramic Mug,East,7,85.73,4.5
+2026-03-15,Ceramic Mug,West,4,47.48,4.5
+2026-03-18,Canvas Tote Bag,East,5,93.67,7
+2026-03-24,Ceramic Mug,North,7,80.41,4.5
+2026-03-29,Notebook Set,North,5,72.14,5
+2026-03-31,Ceramic Mug,South,9,102.83,4.5
+2026-03-31,Notebook Set,West,10,143.53,5
+2026-04-02,Ceramic Mug,East,9,109.47,4.5
+2026-04-02,Notebook Set,South,4,57.5,5
+2026-04-04,Canvas Tote Bag,North,4,70.03,7
+2026-04-09,Scented Candle,West,2,43.36,12.8
+2026-04-11,Canvas Tote Bag,West,8,137.7,7
+2026-04-11,Notebook Set,North,6,91.54,5
+2026-04-12,Canvas Tote Bag,North,4,72.41,7
+2026-04-12,Notebook Set,North,7,107.36,5
+2026-04-18,Canvas Tote Bag,East,2,35.42,7
+2026-04-18,Ceramic Mug,East,1,12.48,4.5
+2026-04-18,Ceramic Mug,South,6,75.12,4.5
+2026-04-18,Scented Candle,East,20,459.94,12.8
+2026-04-20,Canvas Tote Bag,East,4,74.04,7
+2026-04-26,Notebook Set,South,9,137.69,5
+2026-04-27,Scented Candle,South,10,226.48,12.8
+2026-04-30,Ceramic Mug,West,10,121.89,4.5
+2026-05-05,Notebook Set,West,8,117.74,5
+2026-05-08,Canvas Tote Bag,West,3,53.47,7
+2026-05-09,Ceramic Mug,East,10,117.11,4.5
+2026-05-15,Canvas Tote Bag,South,8,145.56,7
+2026-05-16,Scented Candle,North,6,135.41,12.8
+2026-05-17,Notebook Set,West,6,90.77,5
+2026-05-18,Canvas Tote Bag,North,6,103.36,7
+2026-05-18,Canvas Tote Bag,North,6,112.42,7
+2026-05-25,Canvas Tote Bag,North,4,72.56,7
+2026-05-27,Ceramic Mug,North,6,72.34,4.5
+2026-05-27,Scented Candle,South,18,380.28,12.8
+2026-05-31,Ceramic Mug,East,5,57.02,4.5
+2026-06-03,Canvas Tote Bag,North,2,36.24,7
+2026-06-04,Scented Candle,North,16,338.46,12.8
+2026-06-06,Canvas Tote Bag,East,8,148.31,7
+2026-06-06,Canvas Tote Bag,North,8,139.94,7
+2026-06-06,Ceramic Mug,West,4,49.15,4.5
+2026-06-16,Canvas Tote Bag,South,9,160.93,7
+2026-06-19,Notebook Set,South,9,135.43,5
+2026-06-26,Canvas Tote Bag,West,8,142.53,7
+2026-06-27,Ceramic Mug,North,9,104.82,4.5
+2026-06-27,Scented Candle,East,16,368.02,12.8
+2026-06-28,Ceramic Mug,East,2,24.06,4.5
+2026-06-29,Scented Candle,West,20,430.52,12.8
+2026-01-08,Canvas Tote Bag,West,5,87.83,7
+2026-03-05,Ceramic Mug,East,3,,4.5
+not a date,Notebook Set,West,2,30,5
+2026-04-09,Canvas Tote Bag,North,-1,-18,7
+2026-05-02,Ceramic Mug,South,2,abc,4.5
+2026-06-11,Notebook Set,North,900,13500,5
